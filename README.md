@@ -4,6 +4,7 @@ I have many github repos. Some of them are "throwaway" ones, or temporary experi
 The ones below, however, may be of interest to other people.
 
 * [Container IDE](https://github.com/ppbrown/vscode-rancherdesktop-sampleworkflow) Bundled integration of vscode+rancher desktop to optimize developer workflow
+* [Postgres User Admin Tool](https://github.com/ppbrown/postgres-user-control) (golang) - a GUI for sysadmins to manage human access to PostGreSQL
 * [VLM Utils](https://github.com/ppbrown/vlm-utils) (python) - Utilities that may be useful with Visual Language (AI) Models
 * [AI Training](https://github.com/ppbrown/ai-training) (python) - Utilities for training an AI Model
 * [Grafana Containerwatch](https://github.com/ppbrown/helm-grafana-containerwatch) Plugnplay stack to drop a container resource monitoring dashboard into your cluster
