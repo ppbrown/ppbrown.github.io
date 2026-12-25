@@ -3,6 +3,7 @@
 I have many github repos. Some of them are "throwaway" ones, or temporary experiments.
 The ones below, however, may be of interest to other people.
 
+* [Code Architect](https://github.com/ppbrown/code-architect) (opencode extension) - A mini software factory that makes AI code gen more reliable
 * [Container IDE](https://github.com/ppbrown/vscode-rancherdesktop-sampleworkflow) Bundled integration of vscode+rancher desktop to optimize developer workflow
 * [Postgres User Admin Tool](https://github.com/ppbrown/postgres-user-control) (golang) - a GUI for sysadmins to manage human access to PostGreSQL
 * [VLM Utils](https://github.com/ppbrown/vlm-utils) (python) - Utilities that may be useful with Visual Language (AI) Models
